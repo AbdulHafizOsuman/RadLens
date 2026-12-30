@@ -1,0 +1,6 @@
+{
+  "name": "RadLens",
+  "description": "AI-powered radiology imaging utility for analyzing X-rays, MRIs, CT scans, and ultrasounds with structured clinical findings and diagnostic insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
